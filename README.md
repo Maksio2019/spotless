@@ -13,6 +13,9 @@ background playback with the console's own music controls.
 > The same fix is proposed to the original project in
 > [#17](https://github.com/abhi245y/spotless/pull/17).
 
+> For Spotify in the PS5's own music card (Control Center), see
+> [ps5-spotify-card](https://github.com/Maksio2019/ps5-spotify-card). It works with or without Spotless.
+
 ## Demo
 
 [![Spotless running on a PS5](assets/demo/spotless-demo.gif)](assets/demo/spotless-demo.mp4)
