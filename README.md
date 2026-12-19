@@ -8,6 +8,11 @@ Spotify account without linking a PlayStation Network account. Load it once from
 jailbroken session and Spotify keeps working on every launch after that, including
 background playback with the console's own music controls.
 
+> This is a fork of [abhi245y/spotless](https://github.com/abhi245y/spotless) that adds
+> support for Spotify's newer PS5 frontends `85582b5` (December 18, 2026) and `ad3ec52`.
+> The same fix is proposed to the original project in
+> [#17](https://github.com/abhi245y/spotless/pull/17).
+
 ## Demo
 
 [![Spotless running on a PS5](assets/demo/spotless-demo.gif)](assets/demo/spotless-demo.mp4)
@@ -26,20 +31,21 @@ background playback with the console's own music controls.
 
 | Component | Tested |
 | --- | --- |
-| Firmware | **13.00** |
-| Spotify | **01.017.000** (PPSA05688) |
+| Firmware and Spotify | **13.60** with **01.020.000** (this fork), **13.00** with **01.017.000** (original project) |
+| Spotify title | PPSA05688 |
 | Loader | Any ELF loader or Payload Manager |
 
-Only the configuration above has been tested by the maintainer. Spotify 01.017.000
-requires firmware 12.00 or later. Spotless checks the cached frontend before
+Only the configurations above have been tested. Spotify 01.017.000 requires firmware 12.00 or later. Spotless checks the cached frontend before
 patching and refuses versions it does not recognise, so an unsupported app version
 fails safely.
 
 ### Community reports
 
+These reports belong to the original project and its 0.2.0-beta release.
+
 Tried Spotless on your console?
 [Submit a compatibility report](https://github.com/abhi245y/spotless/issues/new?template=compat_report.yml);
-this table updates automatically.
+the original project's table updates automatically.
 
 <!-- compat:start -->
 | Firmware | Status | Reports |
@@ -74,7 +80,7 @@ and restoring the original app.
 ## Download
 
 Get `Spotless.elf` and `Spotless-Restore.elf` from
-[Releases](https://github.com/abhi245y/spotless/releases), or
+[Releases](https://github.com/Maksio2019/spotless/releases), or
 [build from source](docs/DEVELOPMENT.md). Each file ships with a SHA-256 checksum.
 
 ## How it works

@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1-beta
 
 ### Fixed
 
@@ -11,6 +11,9 @@
   [#7](https://github.com/abhi245y/spotless/issues/7).
 - Patching no longer fails when `/data/spotless/` holds backups from an earlier
   frontend or an earlier Spotify install. They are moved to `old-backup-N/`.
+
+- Git keeps `.js` and `.json` files on LF line endings. Building from a Windows
+  checkout produced a patch with a different checksum.
 
 ### Added
 

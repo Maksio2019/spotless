@@ -14,7 +14,7 @@ modifies the Spotify package.
 ## 1. Download
 
 Download `Spotless.elf`, `Spotless-Restore.elf` and their `.sha256` files from
-[Releases](https://github.com/abhi245y/spotless/releases), or
+[Releases](https://github.com/Maksio2019/spotless/releases), or
 [build them](docs/DEVELOPMENT.md). Verify the downloads:
 
 ```sh
