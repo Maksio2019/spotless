@@ -42,14 +42,6 @@ Only the configurations above have been tested. Spotify 01.017.000 requires firm
 patching and refuses versions it does not recognise, so an unsupported app version
 fails safely.
 
-### Community reports
-
-These reports belong to the original project and its 0.2.0-beta release.
-
-Tried Spotless on your console?
-[Submit a compatibility report](https://github.com/abhi245y/spotless/issues/new?template=compat_report.yml);
-the original project's table updates automatically.
-
 <!-- compat:start -->
 | Firmware | Status | Reports |
 | --- | --- | --- |
