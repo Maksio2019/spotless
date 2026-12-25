@@ -42,17 +42,6 @@ Only the configurations above have been tested. Spotify 01.017.000 requires firm
 patching and refuses versions it does not recognise, so an unsupported app version
 fails safely.
 
-<!-- compat:start -->
-| Firmware | Status | Reports |
-| --- | --- | --- |
-| 13.60 | Works | [1 works, 0 does not](https://github.com/abhi245y/spotless/issues?q=label%3Acompat-report%20%2213.60%22) |
-| 13.40 | Does not work | [0 works, 1 does not](https://github.com/abhi245y/spotless/issues?q=label%3Acompat-report%20%2213.40%22) |
-| 13.20 | Does not work | [0 works, 1 does not](https://github.com/abhi245y/spotless/issues?q=label%3Acompat-report%20%2213.20%22) |
-| 12.70 | Works | [1 works, 0 does not](https://github.com/abhi245y/spotless/issues?q=label%3Acompat-report%20%2212.70%22) |
-| 11.20 | Does not work | [0 works, 1 does not](https://github.com/abhi245y/spotless/issues?q=label%3Acompat-report%20%2211.20%22) |
-| 9.60 | Works | [1 works, 0 does not](https://github.com/abhi245y/spotless/issues?q=label%3Acompat-report%20%229.60%22) |
-| 9.00 | Does not work | [0 works, 1 does not](https://github.com/abhi245y/spotless/issues?q=label%3Acompat-report%20%229.00%22) |
-<!-- compat:end -->
 ## Quick start
 
 You need a PS5 with a working jailbreak and an ELF loader. Spotless does not
